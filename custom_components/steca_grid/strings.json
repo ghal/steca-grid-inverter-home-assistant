@@ -1,0 +1,45 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Steca Grid Inverter",
+        "description": "Enter the IP address of your Steca Grid inverter.",
+        "data": {
+          "host": "Host",
+          "scan_interval": "Scan interval (seconds)"
+        },
+        "data_description": {
+          "host": "IP address or hostname of the inverter (e.g., 192.168.1.100)",
+          "scan_interval": "How often to poll for new data (10-300 seconds)"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the inverter. Check the IP address and ensure the inverter is powered on.",
+      "unknown": "Unexpected error occurred."
+    },
+    "abort": {
+      "already_configured": "This inverter is already configured."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "ac_power": { "name": "AC power" },
+      "ac_voltage": { "name": "AC voltage" },
+      "ac_current": { "name": "AC current" },
+      "ac_frequency": { "name": "AC frequency" },
+      "dc_voltage_1": { "name": "DC voltage string 1" },
+      "dc_voltage_2": { "name": "DC voltage string 2" },
+      "dc_current_1": { "name": "DC current string 1" },
+      "dc_current_2": { "name": "DC current string 2" },
+      "link_voltage": { "name": "Link voltage" },
+      "derating": { "name": "Derating" },
+      "grid_power": { "name": "Grid power" },
+      "grid_consumed_power": { "name": "Grid consumed power" },
+      "grid_injected_power": { "name": "Grid injected power" },
+      "own_consumed_power": { "name": "Own consumed power" },
+      "total_yield": { "name": "Total energy yield" },
+      "state": { "name": "Inverter state" }
+    }
+  }
+}

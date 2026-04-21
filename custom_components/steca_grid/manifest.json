@@ -1,0 +1,12 @@
+{
+  "domain": "steca_grid",
+  "name": "Steca Grid Inverter",
+  "codeowners": ["@ghalvatzakis"],
+  "config_flow": true,
+  "documentation": "https://github.com/ghalvatzakis/ha-steca-grid",
+  "integration_type": "device",
+  "iot_class": "local_polling",
+  "issue_tracker": "https://github.com/ghalvatzakis/ha-steca-grid/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}
